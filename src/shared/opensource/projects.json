@@ -9,12 +9,12 @@
       "isFork": false,
       "languages": [
         {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
+          "name": "React",
+          "iconifyClass": "logos-react"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "Redux",
+          "iconifyClass": "logos-redux"
         },
         {
           "name": "JavaScript",
@@ -56,21 +56,21 @@
       "id": "R_kgDOG0_8uQ",
       "name": "HussainAid",
       "createdAt": "2022-02-11T14:50:20Z",
-      "url": "https://github.com/ashutosh1919/react-awesome-shapes",
-      "description": "🌀 Insert Awesome Shapes into Your React Site with Ease.",
+      "url": "https://github.com/Xplora-inc/hussain-aid",
+      "description": "Charity website for HussainAid using React, Redux, Tailwind CSS and TypeScript.",
       "isFork": false,
       "languages": [
         {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
+          "name": "React",
+          "iconifyClass": "logos-react"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "Redux",
+          "iconifyClass": "logos-redux"
         },
         {
-          "name": "TypeOrm",
-          "iconifyClass": "simple-icons:typeorm"
+          "name": "Tailwind CSS",
+          "iconifyClass": "simple-icons:tailwindcss"
         },
         {
           "name": "TypeScript",
@@ -89,6 +89,18 @@
         {
           "name": "TypeScript",
           "iconifyClass": "logos-typescript"
+        },
+        {
+          "name": "MySQL",
+          "iconifyClass": "simple-icons:mysql"
+        },
+        {
+          "name": "Prisma",
+          "iconifyClass": "simple-icons:prisma"
+        },
+        {
+          "name": "Swagger",
+          "iconifyClass": "devicon:swagger"
         }
       ]
     },
@@ -111,6 +123,14 @@
         {
           "name": "Prisma",
           "iconifyClass": "simple-icons:prisma"
+        },
+        {
+          "name": "Swagger",
+          "iconifyClass": "devicon:swagger"
+        },
+        {
+          "name": "WebSocket",
+          "iconifyClass": "simple-icons:websocket"
         }
       ]
     },
@@ -118,17 +138,37 @@
       "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE=",
       "name": "Xplora+",
       "createdAt": "2021-01-01T08:31:51Z",
-      "url": "https://github.com/ashutosh1919/react-liquidswipe",
-      "description": "🚀 Smooth Liquid Swipe Animation to transition between different components.",
+      "url": "https://github.com/Sbieey/xplora",
+      "description": "Xplora+ is an events app that allows users to find and book tickets for events happening around them.",
       "isFork": false,
       "languages": [
         {
-          "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
+          "name": "PHP",
+          "iconifyClass": "logos-php"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "Bootstrap",
+          "iconifyClass": "logos-bootstrap"
+        },
+        {
+          "name": "Laravel",
+          "iconifyClass": "devicon:laravel"
+        },
+        {
+          "name": "MySQL",
+          "iconifyClass": "simple-icons:mysql"
+        },
+        {
+          "name": "Flutter",
+          "iconifyClass": "devicon:flutter"
+        },
+        {
+          "name": "MySQL",
+          "iconifyClass": "simple-icons:mysql"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jwt"
         }
       ]
     },
@@ -136,35 +176,79 @@
       "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE+",
       "name": "EidInthePark",
       "createdAt": "2021-01-01T08:31:51Z",
-      "url": "https://github.com/ashutosh1919/react-liquidswipe",
-      "description": "🚀 Smooth Liquid Swipe Animation to transition between different components.",
+      "url": "https://github.com/Xplora-inc/eid-in-the-park",
+      "description": "Eid in the Park is an event",
       "isFork": false,
       "languages": [
         {
-          "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
+          "name": "React",
+          "iconifyClass": "logos-react"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "Vite",
+          "iconifyClass": "devicon:vitejs"
+        },
+        {
+          "name": "TypeScript",
+          "iconifyClass": "logos-typescript"
+        },
+        {
+          "name": "Tailwind CSS",
+          "iconifyClass": "simple-icons:tailwindcss"
+        },
+        {
+          "name": "TypeORM",
+          "iconifyClass": "simple-icons:typeorm"
+        },
+        {
+          "name": "MySQL",
+          "iconifyClass": "simple-icons:mysql"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jwt"
         }
       ]
     },
     {
-      "id": "MDEwOlJlcG9laXRvcnkzMjU5NDM1MTE=",
+      "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE=",
       "name": "ChopShop Barbing App",
-      "createdAt": "2021-01-01T08:31:51Z",
-      "url": "https://github.com/ashutosh1919/react-liquidswipe",
-      "description": "🚀 Smooth Liquid Swipe Animation to transition between different components.",
+      "createdAt": "2025-05-24T20:41:33Z",
+      "url": "https://github.com/Xplora-inc/chop_shop_backend",
+      "description": "ChopShop is a barbershop app that allows users to find and book appointments with barbers.",
       "isFork": false,
       "languages": [
         {
-          "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
+          "name": "React",
+          "iconifyClass": "logos-react"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "TypeScript",
+          "iconifyClass": "logos-typescript"
+        },
+        {
+          "name": "Flutter",
+          "iconifyClass": "devicon:flutter"
+        },
+        {
+          "name": "NodeJS",
+          "iconifyClass": "logos-nodejs"
+        },
+        {
+          "name": "MySQL",
+          "iconifyClass": "simple-icons:mysql"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jwt"
         }
       ]
     },
@@ -177,12 +261,28 @@
       "isFork": false,
       "languages": [
         {
-          "name": "JavaScript",
+          "name": "TypeScript",
           "iconifyClass": "logos-javascript"
         },
         {
-          "name": "CSS",
+          "name": "Prisma",
           "iconifyClass": "logos-css-3"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jwt"
+        },
+        {
+          "name": "GraphQL",
+          "iconifyClass": "simple-icons:graphql"
+        },
+        {
+          "name": "Nexus",
+          "iconifyClass": "devicon:nexus"
+        },
+        {
+          "name": "Swagger",
+          "iconifyClass": "devicon:swagger"
         }
       ]
     },
@@ -206,19 +306,92 @@
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE=",
+      "name": "Password Checkmate",
+      "createdAt": "2024-12-09T08:31:51Z",
+      "url": "https://github.com/Sbieey/password_checkmate",
+      "description": "Password Checkmate is a password manager that allows users to securely store and manage their passwords.",
+      "languages": [
+        {
+          "name": "Flutter",
+          "iconifyClass": "devicon:flutter"
+        },
+        {
+          "name": "Dart",
+          "iconifyClass": "logos-dart"
+        },
+        {
+          "name": "Firebase",
+          "iconifyClass": "simple-icons:firebase"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jwt"
+        },
+        {
+          "name": "Encryption",
+          "iconifyClass": "cryptography-icon:aes-256-cbc"
+        },
+        {
+          "name": "Encryption",
+          "iconifyClass": "cryptography-icon:aes-256-gcm"
+        },
+        {
+          "name": "Encryption",
+          "iconifyClass": "cryptography-icon:hmac-sha256"
+        }
+      ]
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE=",
       "name": "Asqiu",
-      "createdAt": "2021-01-01T08:31:51Z",
-      "url": "https://github.com/ashutosh1919/react-liquidswipe",
-      "description": "🚀 Smooth Liquid Swipe Animation to transition between different components.",
+      "createdAt": "2024-05-01T08:31:51Z",
+      "url": "https://github.com/Asqiu-Ltd/Asqiu-backend",
+      "description": "Asqiu is a web and mobile based educational platform that allows users to find and book appointments with mentors and students.",
       "isFork": false,
       "languages": [
         {
-          "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
+          "name": "NodeJS",
+          "iconifyClass": "logos-nodejs"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "PostgreSQL",
+          "iconifyClass": "logos-postgresql"
+        },
+        {
+          "name": "TypeORM",
+          "iconifyClass": "simple-icons:typeorm"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jwt"
+        },
+        {
+          "name": "GraphQL",
+          "iconifyClass": "simple-icons:graphql"
+        },
+        {
+          "name": "Swagger",
+          "iconifyClass": "devicon:swagger"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
+        },
+        {
+          "name": "Redis",
+          "iconifyClass": "simple-icons:redis"
+        },
+        {
+          "name": "BullMQ",
+          "iconifyClass": "simple-icons:bullmq"
+        },
+        {
+          "name": "WebSocket",
+          "iconifyClass": "simple-icons:websocket"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jwt"
         }
       ]
     }
